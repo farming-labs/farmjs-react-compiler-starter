@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@farm.js/core':
-        specifier: 0.1.80
-        version: 0.1.80(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))
+        specifier: 0.1.87
+        version: 0.1.87(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))
       '@farm.js/react':
         specifier: 0.1.0-beta.44
-        version: 0.1.0-beta.44(@farm.js/core@0.1.80(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@10.2.2)
+        version: 0.1.0-beta.44(@farm.js/core@0.1.87(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@10.2.2)
       '@fontsource-variable/geist':
         specifier: 5.3.0
         version: 5.3.0
@@ -31,8 +31,8 @@ importers:
         version: 0.35.5(@types/node@22.20.1)
     devDependencies:
       '@farm.js/cli':
-        specifier: 0.1.80
-        version: 0.1.80(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))
+        specifier: 0.1.87
+        version: 0.1.87(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))
       '@playwright/test':
         specifier: ^1.63.0
         version: 1.64.1
@@ -136,13 +136,13 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@farm.js/cli@0.1.80':
-    resolution: {integrity: sha512-keV4WBpAtoFYCxQ4N2IWkWmQYl1NwzGp1AOtYQSnrtMbjN7S7vQ6GrAo5goO+4xnbTIdc8KRzr692AesmrmV8A==}
+  '@farm.js/cli@0.1.87':
+    resolution: {integrity: sha512-MgVZJRtYogOLNx3ghJo4m/PpTrKp5hD2PCpdnG7bGKHBF0tQ/CH5kBOQSE1WR7x9LTmJk398U0JnU3fooacojg==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
-  '@farm.js/core@0.1.80':
-    resolution: {integrity: sha512-BxljQ5FeOpTI4AA/UjanHwhB/Hg3dcRGWN8Sky1Id9RWm4yRKj/dxbhs5l4pKUCiMHIao/iH/DNzRUEyEDUx1A==}
+  '@farm.js/core@0.1.87':
+    resolution: {integrity: sha512-DGNFmBCCVh+9Xds5vlLpOlgXQ87N5yXITXeHgPDI53qkd6q1K3a+3mw/cbJ9ngVgxJ/fVFkodjxfdnRKsDPG4g==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       '@farming-labs/docs': ^0.2.118
@@ -165,8 +165,8 @@ packages:
       sharp:
         optional: true
 
-  '@farm.js/islx@0.0.25':
-    resolution: {integrity: sha512-sB8efeUkS6N4MIY8yStxOTqjDi7EaBPiokKTPETj0Z1ImDuJa4aenvrn8dA4sRPvmoXTYAj8JKk93NHK9sQBVA==}
+  '@farm.js/islx@0.0.30':
+    resolution: {integrity: sha512-Bz8Z3mMNDF69MYNhhJebW5YaO9DyCpTHjuWPZYwoaW2O6eXLj3ZIb2tei6J/E05e/aZIZO/4f1cQEehrH0cGog==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@tanstack/react-router': '>=1.170'
@@ -194,60 +194,60 @@ packages:
       react: ^18.3.0 || ^19.0.0
       react-dom: ^18.3.0 || ^19.0.0
 
-  '@farm.js/tunnel-darwin-arm64@0.1.2':
-    resolution: {integrity: sha512-IX/DKuPjZznobkS2+QlLkIkh1b1glotch1XZgR40b2AOUPVsmZCmIqveYfExe1eRxbHmmdKj3ZpeOGbjMIBjIg==}
+  '@farm.js/tunnel-darwin-arm64@0.1.3':
+    resolution: {integrity: sha512-PggIFqwXzoCFnopdDHw5cwAcSy9zkatA3aPnHeMZOrwll6/H7Eh1MIbilmlglIQqZInzBcJ4tIk+XCRQOsWMRA==}
     engines: {node: '>=20.0.0'}
     cpu: [arm64]
     os: [darwin]
 
-  '@farm.js/tunnel-darwin-x64@0.1.2':
-    resolution: {integrity: sha512-5Ash9dxMH9SSui8y87a592iU81aIfmezKRtDwI9HF7Ij4OUwKTGek7PzQlyg9LBevXFYcO21HaFBLl30oIhyVw==}
+  '@farm.js/tunnel-darwin-x64@0.1.3':
+    resolution: {integrity: sha512-gju4YuXv8FbIrgME7J6Qz8IidXTbNNS07gGqqEYVlLcgiFlRG0dS2fzZQigLdh/QVt+P12PeoNaMuGX2mva9dg==}
     engines: {node: '>=20.0.0'}
     cpu: [x64]
     os: [darwin]
 
-  '@farm.js/tunnel-linux-arm64-gnu@0.1.2':
-    resolution: {integrity: sha512-9nPL2VcJSTi0PUUyqx/tUt86FyHFN1+O029JJkhUG13FhTki8tYFpD/t6P78B3NVQETg4CHcKIB1kgZ8PUE7+w==}
+  '@farm.js/tunnel-linux-arm64-gnu@0.1.3':
+    resolution: {integrity: sha512-BY88nPAkoHcliTgCsrNwMmgKRhit8N+59okdP9Y6z7alilXqNNDl8QFChFT3Nu1FAQzPq8bCE7pLzY9b5JrGTA==}
     engines: {node: '>=20.0.0'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@farm.js/tunnel-linux-arm64-musl@0.1.2':
-    resolution: {integrity: sha512-ackvEXCWUCbfPhVK6AOrI22U0k7rasMbg32xgM7tVtWZ0P3Qg69OP1xVl9DBisXiQbbHZli3WrDHzwff6W089Q==}
+  '@farm.js/tunnel-linux-arm64-musl@0.1.3':
+    resolution: {integrity: sha512-usf76Z78rovJ7crYuNUY5ayzaAMqhJ4HXVTMja+bSbyiZ9La6KG84eotbnW5yxf+0QhIEL6IMu1jRiN7nIBK/A==}
     engines: {node: '>=20.0.0'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@farm.js/tunnel-linux-x64-gnu@0.1.2':
-    resolution: {integrity: sha512-8bZU6gqvPlOximP9Raub9IdR/F7HUgPmC8hwPS84Y/lm43eHvfhjOg04wfPc/sBHG6fBwI/dUDLqwCL8EXcqDg==}
+  '@farm.js/tunnel-linux-x64-gnu@0.1.3':
+    resolution: {integrity: sha512-7WhUPVJ/HdyORH7Af8jdiE1ruIZF1bMBjdeI+Z2F15IG1eQS6/oky1fAnArPzmIWSfYvfh5Vg7S84wFWs3w9kA==}
     engines: {node: '>=20.0.0'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@farm.js/tunnel-linux-x64-musl@0.1.2':
-    resolution: {integrity: sha512-Cs+3MP+1+FMJvFYaqULU7DQ6lLmN7YGrq/UGBgG2OuRb+dA7EV1z60lwG1ocT318MlBluHh+mbNKT0MJLHLbpg==}
+  '@farm.js/tunnel-linux-x64-musl@0.1.3':
+    resolution: {integrity: sha512-Ofpo9CdQ5mlPqy6kWYEvWTXiyk95XWx5vC/YrO0IVQnMm2SxqlCWU7NBMg9QR7WD8IvI+iog9gzD9AM48jY75A==}
     engines: {node: '>=20.0.0'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@farm.js/tunnel-win32-arm64-msvc@0.1.2':
-    resolution: {integrity: sha512-Ezwuxsu8hrKxPQ6JdfBIyzjxks2TzodesGku+5gyEoSYgETTw2Fq0sTSJBOt2mbfU8J12rDHIKtrFWmxJQGx8g==}
+  '@farm.js/tunnel-win32-arm64-msvc@0.1.3':
+    resolution: {integrity: sha512-lDBwGv0mf8dh0AZ7JRC7K4PSNh/C1Wgog/AyEMR6FjYo2eJ4sBLDWt7mlEVLVkZ+iqB527eXz2A6eMDGAXPmPA==}
     engines: {node: '>=20.0.0'}
     cpu: [arm64]
     os: [win32]
 
-  '@farm.js/tunnel-win32-x64-msvc@0.1.2':
-    resolution: {integrity: sha512-zmxwZWpwylBwYaAt7cZzx8p4S4fS10GSRnc/L4jj8Jo9a6PpgHH9RTvimcK7U84A9oWaOGsUKBthz7mT+OGnDg==}
+  '@farm.js/tunnel-win32-x64-msvc@0.1.3':
+    resolution: {integrity: sha512-cSykRBprnZwDe2bi1Hime65OJMifWjU1277Fb8OtpOD6Nu9C0dRE/jVMyrghGhNz69phhuCDkJfH7ekYy2jisQ==}
     engines: {node: '>=20.0.0'}
     cpu: [x64]
     os: [win32]
 
-  '@farm.js/tunnel@0.1.2':
-    resolution: {integrity: sha512-9Rmep2U0eCCWx6zwLb1VAfjbYfsbGtXBsMZusSvYkbCV+3eEcz6+GhfOi7A8gfp7JiAdkiOpmGhmaJnc8wEb1A==}
+  '@farm.js/tunnel@0.1.3':
+    resolution: {integrity: sha512-3Vgq5FEDzdXfmW8cuDvUzif17AEbdSCqlfv6BPbM25miaglwqKeKPJ0xsK17NsDbEC6addtrRDaNu8yIbNf9eA==}
     engines: {node: '>=20.0.0'}
 
   '@farming-labs/orm-d1@0.0.66':
@@ -2061,10 +2061,10 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@farm.js/cli@0.1.80(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))':
+  '@farm.js/cli@0.1.87(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))':
     dependencies:
-      '@farm.js/core': 0.1.80(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))
-      '@farm.js/tunnel': 0.1.2
+      '@farm.js/core': 0.1.87(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))
+      '@farm.js/tunnel': 0.1.3
       commander: 11.1.0
       croner: 9.1.0
       picocolors: 1.1.1
@@ -2133,9 +2133,9 @@ snapshots:
       - utf-8-validate
       - yaml
 
-  '@farm.js/core@0.1.80(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))':
+  '@farm.js/core@0.1.87(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))':
     dependencies:
-      '@farm.js/islx': 0.0.25(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0))
+      '@farm.js/islx': 0.0.30(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0))
       '@farming-labs/orm': 0.0.66
       '@farming-labs/orm-runtime': 0.0.66(db0@0.3.4)
       '@farming-labs/orm-sql': 0.0.66
@@ -2229,7 +2229,7 @@ snapshots:
       - utf-8-validate
       - yaml
 
-  '@farm.js/islx@0.0.25(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0))':
+  '@farm.js/islx@0.0.30(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0))':
     dependencies:
       estree-walker: 3.0.3
       is-reference: 3.0.3
@@ -2240,49 +2240,49 @@ snapshots:
       react-dom: 19.3.0(react@19.3.0)
       vite: 8.3.4(@types/node@22.20.1)(jiti@2.7.0)
 
-  '@farm.js/react@0.1.0-beta.44(@farm.js/core@0.1.80(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@10.2.2)':
+  '@farm.js/react@0.1.0-beta.44(@farm.js/core@0.1.87(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(supports-color@10.2.2)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
-      '@farm.js/core': 0.1.80(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))
+      '@farm.js/core': 0.1.87(@tailwindcss/vite@4.3.3(vite@8.3.4(@types/node@22.20.1)(jiti@2.7.0)))(@types/node@22.20.1)(crossws@0.4.15(srvx@1.0.6))(jiti@2.7.0)(ocache@0.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sharp@0.35.5(@types/node@22.20.1))
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@farm.js/tunnel-darwin-arm64@0.1.2':
+  '@farm.js/tunnel-darwin-arm64@0.1.3':
     optional: true
 
-  '@farm.js/tunnel-darwin-x64@0.1.2':
+  '@farm.js/tunnel-darwin-x64@0.1.3':
     optional: true
 
-  '@farm.js/tunnel-linux-arm64-gnu@0.1.2':
+  '@farm.js/tunnel-linux-arm64-gnu@0.1.3':
     optional: true
 
-  '@farm.js/tunnel-linux-arm64-musl@0.1.2':
+  '@farm.js/tunnel-linux-arm64-musl@0.1.3':
     optional: true
 
-  '@farm.js/tunnel-linux-x64-gnu@0.1.2':
+  '@farm.js/tunnel-linux-x64-gnu@0.1.3':
     optional: true
 
-  '@farm.js/tunnel-linux-x64-musl@0.1.2':
+  '@farm.js/tunnel-linux-x64-musl@0.1.3':
     optional: true
 
-  '@farm.js/tunnel-win32-arm64-msvc@0.1.2':
+  '@farm.js/tunnel-win32-arm64-msvc@0.1.3':
     optional: true
 
-  '@farm.js/tunnel-win32-x64-msvc@0.1.2':
+  '@farm.js/tunnel-win32-x64-msvc@0.1.3':
     optional: true
 
-  '@farm.js/tunnel@0.1.2':
+  '@farm.js/tunnel@0.1.3':
     optionalDependencies:
-      '@farm.js/tunnel-darwin-arm64': 0.1.2
-      '@farm.js/tunnel-darwin-x64': 0.1.2
-      '@farm.js/tunnel-linux-arm64-gnu': 0.1.2
-      '@farm.js/tunnel-linux-arm64-musl': 0.1.2
-      '@farm.js/tunnel-linux-x64-gnu': 0.1.2
-      '@farm.js/tunnel-linux-x64-musl': 0.1.2
-      '@farm.js/tunnel-win32-arm64-msvc': 0.1.2
-      '@farm.js/tunnel-win32-x64-msvc': 0.1.2
+      '@farm.js/tunnel-darwin-arm64': 0.1.3
+      '@farm.js/tunnel-darwin-x64': 0.1.3
+      '@farm.js/tunnel-linux-arm64-gnu': 0.1.3
+      '@farm.js/tunnel-linux-arm64-musl': 0.1.3
+      '@farm.js/tunnel-linux-x64-gnu': 0.1.3
+      '@farm.js/tunnel-linux-x64-musl': 0.1.3
+      '@farm.js/tunnel-win32-arm64-msvc': 0.1.3
+      '@farm.js/tunnel-win32-x64-msvc': 0.1.3
 
   '@farming-labs/orm-d1@0.0.66':
     dependencies:
